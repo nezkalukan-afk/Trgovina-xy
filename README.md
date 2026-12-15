@@ -27,7 +27,7 @@ Povezava z računom poteka preko vezne tabele placilo_kos.
 5.	**Placilo_kos:** tabela je vmesna tabela, ki generira primarni ključ s pomočjo dveh tujih ključev: izdelek_zaloga.id ter placilo_racun.payment_id. 
 To nam zagotavlja, da je posamezen izdelek povezan le z enim določenim računom.
 Povezava: en račun lahko vsebuje več kosov, posamezen kos pa je na največ enem računu (1:n).
-6.	****Placilo_racun**: še zadnja tabela, ki vsebuje 5 atributov, ki opisujejo en točno določen račun (znesek, datum in uro plačila, način plačila ter ime prodajalca).
+6.	**Placilo_racun**: še zadnja tabela, ki vsebuje 5 atributov, ki opisujejo en točno določen račun (znesek, datum in uro plačila, način plačila ter ime prodajalca).
 Povezava: en račun ima lahko več kosov v tabeli placilo_kos (1:n).
 
 Uporabniki: Uporabniki našega sistema so prodajalci in upravljalci naše trgovine.
